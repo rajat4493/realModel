@@ -1,0 +1,7 @@
+torch
+datasets
+accelerate
+sentencepiece
+transformers==4.49.0
+peft
+
